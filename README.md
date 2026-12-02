@@ -29,8 +29,8 @@ A Python command-line tool for examining a Spotify library and creating genre- o
 ## Core stack
 
 - **Application development:** Python, Dart, Flutter, JavaScript
-- **Backend and APIs:** FastAPI, Node.js, REST APIs
-- **Data and storage:** SQLite, PostgreSQL, MySQL
+- **Backend and APIs:** FastAPI, Django, Node.js, PHP, Symfony, REST APIs
+- **Data and storage:** SQLite, PostgreSQL, MySQL, Microsoft SQL Server, Oracle Database, MongoDB, NoSQL
 - **Engineering tools:** Git, GitHub Actions, pytest
 
 ## Engineering practices

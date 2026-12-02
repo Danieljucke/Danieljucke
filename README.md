@@ -10,9 +10,9 @@ I build practical software that turns complex workflows into clear, maintainable
 
 A local-first Windows music organizer for identifying tracks, completing metadata, and safely arranging audio libraries. Built with Python, FastAPI, SQLite, Chromaprint, AcoustID, and MusicBrainz; the project includes recovery journals, SHA-256 verification, tests, documentation, and a Windows release.
 
-### [Media Duplicate Finder](https://github.com/Danieljucke/Media-filter)
+### [Clustriva](https://github.com/Danieljucke/Clustriva)
 
-A Python and Tkinter desktop tool for reviewing visually similar images and videos before deletion. It combines perceptual hashing, Pillow, and OpenCV while keeping destructive actions explicit and user-confirmed.
+An open-source, local-first file organizer for sorting folders, finding duplicate and similar files, and reviewing changes before moving anything. It supports set-aside files, undo, and interrupted-move recovery. The [Windows v0.6.0 release](https://github.com/Danieljucke/Clustriva/releases/tag/v0.6.0) includes installer and portable downloads; macOS and Linux can run from source with limited testing.
 
 ### [Deezer to Spotify](https://github.com/Danieljucke/DeezerToSpotify)
 
@@ -21,6 +21,10 @@ A focused Python utility that reads public Deezer playlists, searches Spotify, c
 ### [SpotiFilter](https://github.com/Danieljucke/SpotiFilter)
 
 A Python command-line tool for examining a Spotify library and creating genre- or region-based playlists. It handles OAuth credentials through environment variables and avoids duplicate additions.
+
+## Additional projects
+
+- **[Media Duplicate Finder](https://github.com/Danieljucke/Media-filter):** A Python and Tkinter desktop utility for reviewing visually similar photos and videos using perceptual hashing and OpenCV, with explicit confirmation before deletion.
 
 ## Core stack
 
